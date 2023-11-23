@@ -1,14 +1,14 @@
 export const nav = [
   {
-    name: 'intro'
+    name: 'home'
   },
   {
-    name: 'profession'
+    name: 'page3'
   },
   {
-    name: 'works'
+    name: 'page4'
   },
   {
-    name: 'contact'
+    name: 'page2'
   }
 ];

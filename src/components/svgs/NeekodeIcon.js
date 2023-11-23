@@ -1,18 +1,7 @@
 import * as React from 'react';
 import { useEffect, useState } from 'react';
 
-/**
- *  My current logo for Neekode.
- *  Note: for future SVGs, we can just convert them into components.
- *  My workflow for this one was--
- *  1. Create SVG using https://editor.method.ac/. Export code.
- *  2. Get code into SVGR.com. Export custom component using their awesome tools.
- *
- *  It being a component brings it into React land, which allows us to do stuff like
- *  passing props and customizing pieces. This one has a dark mode toggle, for instance.
- *
- *  TODO: Workshop icon?
- */
+// Example icon for new project.
 function NeekodeIcon({ theme }) {
   const [isDark, setIsDark] = useState(theme === 'dark');
   useEffect(() => {

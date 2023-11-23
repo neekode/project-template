@@ -15,26 +15,23 @@ export default function Nav() {
     // mode
   } = useCommonState();
 
-  // ${theme}-theme ${mode}-mode
   return (
     <nav
       className="flex justify-between border-b px-4"
     >
       { /* Mapping from nav constant for all nav buttons. */ }
       { nav.map(({ name }) => {
-        const isIntroLink = name === 'intro';
+        const isHomeLink = name === 'home';
         return (
           <div key={ `${name}-key` } className="my-auto ">
-            <Link href={ `/${!isIntroLink ? name : ''}` }>
-              { !isIntroLink ? name : <NeekodeIcon theme={ theme } /> }
+            <Link href={ `/${!isHomeLink ? name : ''}` }>
+              { !isHomeLink ? name : <NeekodeIcon theme={ theme } /> }
             </Link>
           </div>
         );
       }) }
       <div className="my-auto">
         <Switch
-          // defaultChecked={ !isDark }
-          // colorScheme="blackAlpha"
           onChange={ handleThemeChange }
         />
       </div>

@@ -1,11 +1,11 @@
 export const metadata = {
-  title: 'intro - neekode'
+  title: 'home - template'
 };
 
-export default function Intro() {
+export default function Home() {
   return (
-    <div id="intro" className="page">
-      intro
+    <div id="home" className="page">
+      home
     </div>
   );
 }

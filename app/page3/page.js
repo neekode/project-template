@@ -1,15 +1,15 @@
 export const metadata = {
-  title: 'profession - neekode'
+  title: 'page3 - template'
 };
 
 // { children }
-export default function Profession() {
+export default function page3() {
   return (
     <div
-      id="profession"
+      id="page3"
       className="page"
     >
-      profession
+      page3
     </div>
   );
 }

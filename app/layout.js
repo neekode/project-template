@@ -13,8 +13,8 @@ import Providers from '../src/providers';
 
 export const metadata = {
   title: {
-    template: '%s - neekode',
-    default: 'work portfolio - neekode'
+    template: 'project template',
+    default: 'project template'
   }
 };
 
